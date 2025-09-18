@@ -1,0 +1,593 @@
+{
+  "title": "Smoke Test Run",
+  "data_summaries": [
+    {
+      "dataset": {
+        "name": "Alien-Herbs-business-plan-financial3-1758125906671",
+        "display_name": "Alien-Herbs-business-plan-financial3-1758125906671 (Assumptions)",
+        "source": "data\\uploads\\Alien-Herbs-business-plan-financial3-1758125906671.xlsx",
+        "sheet_name": "Assumptions"
+      },
+      "row_count": 26,
+      "column_count": 2,
+      "numeric_column_count": 0,
+      "top_metrics": []
+    },
+    {
+      "dataset": {
+        "name": "Alien-Herbs-business-plan-financial3-1758125906671",
+        "display_name": "Alien-Herbs-business-plan-financial3-1758125906671 (Start-Up Costs )",
+        "source": "data\\uploads\\Alien-Herbs-business-plan-financial3-1758125906671.xlsx",
+        "sheet_name": "Start-Up Costs "
+      },
+      "row_count": 20,
+      "column_count": 4,
+      "numeric_column_count": 0,
+      "top_metrics": []
+    },
+    {
+      "dataset": {
+        "name": "Alien-Herbs-business-plan-financial3-1758125906671",
+        "display_name": "Alien-Herbs-business-plan-financial3-1758125906671 (Initial working capital )",
+        "source": "data\\uploads\\Alien-Herbs-business-plan-financial3-1758125906671.xlsx",
+        "sheet_name": "Initial working capital "
+      },
+      "row_count": 21,
+      "column_count": 22,
+      "numeric_column_count": 0,
+      "top_metrics": []
+    },
+    {
+      "dataset": {
+        "name": "Alien-Herbs-business-plan-financial3-1758125906671",
+        "display_name": "Alien-Herbs-business-plan-financial3-1758125906671 (Infrastructure)",
+        "source": "data\\uploads\\Alien-Herbs-business-plan-financial3-1758125906671.xlsx",
+        "sheet_name": "Infrastructure"
+      },
+      "row_count": 38,
+      "column_count": 5,
+      "numeric_column_count": 2,
+      "top_metrics": []
+    },
+    {
+      "dataset": {
+        "name": "Alien-Herbs-business-plan-financial3-1758125906671",
+        "display_name": "Alien-Herbs-business-plan-financial3-1758125906671 (Cost assumptions - Peppers)",
+        "source": "data\\uploads\\Alien-Herbs-business-plan-financial3-1758125906671.xlsx",
+        "sheet_name": "Cost assumptions - Peppers"
+      },
+      "row_count": 28,
+      "column_count": 5,
+      "numeric_column_count": 0,
+      "top_metrics": []
+    },
+    {
+      "dataset": {
+        "name": "Alien-Herbs-business-plan-financial3-1758125906671",
+        "display_name": "Alien-Herbs-business-plan-financial3-1758125906671 (Cost assumptions - Greens)",
+        "source": "data\\uploads\\Alien-Herbs-business-plan-financial3-1758125906671.xlsx",
+        "sheet_name": "Cost assumptions - Greens"
+      },
+      "row_count": 37,
+      "column_count": 5,
+      "numeric_column_count": 0,
+      "top_metrics": []
+    },
+    {
+      "dataset": {
+        "name": "Alien-Herbs-business-plan-financial3-1758125906671",
+        "display_name": "Alien-Herbs-business-plan-financial3-1758125906671 (Revenue Assumptions)",
+        "source": "data\\uploads\\Alien-Herbs-business-plan-financial3-1758125906671.xlsx",
+        "sheet_name": "Revenue Assumptions"
+      },
+      "row_count": 34,
+      "column_count": 15,
+      "numeric_column_count": 0,
+      "top_metrics": []
+    },
+    {
+      "dataset": {
+        "name": "Alien-Herbs-business-plan-financial3-1758125906671",
+        "display_name": "Alien-Herbs-business-plan-financial3-1758125906671 (COGS)",
+        "source": "data\\uploads\\Alien-Herbs-business-plan-financial3-1758125906671.xlsx",
+        "sheet_name": "COGS"
+      },
+      "row_count": 20,
+      "column_count": 15,
+      "numeric_column_count": 0,
+      "top_metrics": []
+    },
+    {
+      "dataset": {
+        "name": "Alien-Herbs-business-plan-financial3-1758125906671",
+        "display_name": "Alien-Herbs-business-plan-financial3-1758125906671 (Y1 FCF)",
+        "source": "data\\uploads\\Alien-Herbs-business-plan-financial3-1758125906671.xlsx",
+        "sheet_name": "Y1 FCF"
+      },
+      "row_count": 54,
+      "column_count": 23,
+      "numeric_column_count": 3,
+      "top_metrics": [
+        {
+          "dataset_name": "Alien-Herbs-business-plan-financial3-1758125906671 (Y1 FCF)",
+          "column_name": "Unnamed: 22",
+          "total": 1460619.630483944,
+          "average": 1460619.630483944,
+          "minimum": 1460619.630483944,
+          "maximum": 1460619.630483944,
+          "top_values": [
+            {
+              "label": "Subtotal",
+              "value": 1460619.630483944
+            },
+            {
+              "label": "Accounts payable balance",
+              "value": 0.0
+            },
+            {
+              "label": "Advertising & Marketing",
+              "value": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dataset": {
+        "name": "Alien-Herbs-business-plan-financial3-1758125906671",
+        "display_name": "Alien-Herbs-business-plan-financial3-1758125906671 (15month FCF)",
+        "source": "data\\uploads\\Alien-Herbs-business-plan-financial3-1758125906671.xlsx",
+        "sheet_name": "15month FCF"
+      },
+      "row_count": 54,
+      "column_count": 23,
+      "numeric_column_count": 3,
+      "top_metrics": [
+        {
+          "dataset_name": "Alien-Herbs-business-plan-financial3-1758125906671 (15month FCF)",
+          "column_name": "Unnamed: 22",
+          "total": 1460619.630483944,
+          "average": 1460619.630483944,
+          "minimum": 1460619.630483944,
+          "maximum": 1460619.630483944,
+          "top_values": [
+            {
+              "label": "Subtotal",
+              "value": 1460619.630483944
+            },
+            {
+              "label": "Accounts receivable balance",
+              "value": 0.0
+            },
+            {
+              "label": "Advertising & Marketing",
+              "value": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dataset": {
+        "name": "Alien-Herbs-business-plan-financial3-1758125906671",
+        "display_name": "Alien-Herbs-business-plan-financial3-1758125906671 (Costs - Fixed & Variable )",
+        "source": "data\\uploads\\Alien-Herbs-business-plan-financial3-1758125906671.xlsx",
+        "sheet_name": "Costs - Fixed & Variable "
+      },
+      "row_count": 37,
+      "column_count": 18,
+      "numeric_column_count": 0,
+      "top_metrics": []
+    },
+    {
+      "dataset": {
+        "name": "Alien-Herbs-business-plan-financial3-1758125906671",
+        "display_name": "Alien-Herbs-business-plan-financial3-1758125906671 (P&L)",
+        "source": "data\\uploads\\Alien-Herbs-business-plan-financial3-1758125906671.xlsx",
+        "sheet_name": "P&L"
+      },
+      "row_count": 24,
+      "column_count": 14,
+      "numeric_column_count": 0,
+      "top_metrics": []
+    },
+    {
+      "dataset": {
+        "name": "Alien-Herbs-business-plan-financial3-1758125906671",
+        "display_name": "Alien-Herbs-business-plan-financial3-1758125906671 (Revenue Year 2)",
+        "source": "data\\uploads\\Alien-Herbs-business-plan-financial3-1758125906671.xlsx",
+        "sheet_name": "Revenue Year 2"
+      },
+      "row_count": 34,
+      "column_count": 15,
+      "numeric_column_count": 0,
+      "top_metrics": []
+    },
+    {
+      "dataset": {
+        "name": "Alien-Herbs-business-plan-financial3-1758125906671",
+        "display_name": "Alien-Herbs-business-plan-financial3-1758125906671 (COGS (Y2))",
+        "source": "data\\uploads\\Alien-Herbs-business-plan-financial3-1758125906671.xlsx",
+        "sheet_name": "COGS (Y2)"
+      },
+      "row_count": 17,
+      "column_count": 15,
+      "numeric_column_count": 0,
+      "top_metrics": []
+    },
+    {
+      "dataset": {
+        "name": "Alien-Herbs-business-plan-financial3-1758125906671",
+        "display_name": "Alien-Herbs-business-plan-financial3-1758125906671 (Costs - F&V Y2)",
+        "source": "data\\uploads\\Alien-Herbs-business-plan-financial3-1758125906671.xlsx",
+        "sheet_name": "Costs - F&V Y2"
+      },
+      "row_count": 41,
+      "column_count": 16384,
+      "numeric_column_count": 0,
+      "top_metrics": []
+    },
+    {
+      "dataset": {
+        "name": "Alien-Herbs-business-plan-financial3-1758125906671",
+        "display_name": "Alien-Herbs-business-plan-financial3-1758125906671 (Y2FCF)",
+        "source": "data\\uploads\\Alien-Herbs-business-plan-financial3-1758125906671.xlsx",
+        "sheet_name": "Y2FCF"
+      },
+      "row_count": 55,
+      "column_count": 20,
+      "numeric_column_count": 2,
+      "top_metrics": [
+        {
+          "dataset_name": "Alien-Herbs-business-plan-financial3-1758125906671 (Y2FCF)",
+          "column_name": "Unnamed: 19",
+          "total": 2552251.846590909,
+          "average": 1276125.9232954546,
+          "minimum": 1224864.346590909,
+          "maximum": 1327387.5,
+          "top_values": [
+            {
+              "label": "TOTAL CASH RECEIPTS",
+              "value": 1327387.5
+            },
+            {
+              "label": "Subtotal",
+              "value": 1224864.346590909
+            },
+            {
+              "label": "Accounts payable balance",
+              "value": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dataset": {
+        "name": "Alien-Herbs-business-plan-financial3-1758125906671",
+        "display_name": "Alien-Herbs-business-plan-financial3-1758125906671 (Sheet8)",
+        "source": "data\\uploads\\Alien-Herbs-business-plan-financial3-1758125906671.xlsx",
+        "sheet_name": "Sheet8"
+      },
+      "row_count": 47,
+      "column_count": 18,
+      "numeric_column_count": 3,
+      "top_metrics": [
+        {
+          "dataset_name": "Alien-Herbs-business-plan-financial3-1758125906671 (Sheet8)",
+          "column_name": "Unnamed: 17",
+          "total": 0.0,
+          "average": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "top_values": [
+            {
+              "label": "Accounts payable balance",
+              "value": 0.0
+            },
+            {
+              "label": "Accounts receivable balance",
+              "value": 0.0
+            },
+            {
+              "label": "Advertising & Marketing",
+              "value": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dataset": {
+        "name": "Alien-Herbs-business-plan-financial3-1758125906671",
+        "display_name": "Alien-Herbs-business-plan-financial3-1758125906671 (P&L Year 2)",
+        "source": "data\\uploads\\Alien-Herbs-business-plan-financial3-1758125906671.xlsx",
+        "sheet_name": "P&L Year 2"
+      },
+      "row_count": 25,
+      "column_count": 17,
+      "numeric_column_count": 3,
+      "top_metrics": [
+        {
+          "dataset_name": "Alien-Herbs-business-plan-financial3-1758125906671 (P&L Year 2)",
+          "column_name": "Unnamed: 15",
+          "total": 1224864.3465909092,
+          "average": 1224864.3465909092,
+          "minimum": 1224864.3465909092,
+          "maximum": 1224864.3465909092,
+          "top_values": [
+            {
+              "label": "Alien Herbs",
+              "value": 0.0
+            },
+            {
+              "label": "Ammortization",
+              "value": 0.0
+            },
+            {
+              "label": "Brokerage",
+              "value": 0.0
+            }
+          ]
+        },
+        {
+          "dataset_name": "Alien-Herbs-business-plan-financial3-1758125906671 (P&L Year 2)",
+          "column_name": "Unnamed: 16",
+          "total": -31917.500000000233,
+          "average": -31917.500000000233,
+          "minimum": -31917.500000000233,
+          "maximum": -31917.500000000233,
+          "top_values": [
+            {
+              "label": "Alien Herbs",
+              "value": 0.0
+            },
+            {
+              "label": "Ammortization",
+              "value": 0.0
+            },
+            {
+              "label": "Brokerage",
+              "value": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "title": "Unnamed: 22 peaks at 1,460,619.63 for Subtotal",
+      "description": "Total unnamed: 22 of 1,460,619.63. Average of 1,460,619.63. Range 1,460,619.63 to 1,460,619.63. Top performer Subtotal contributing 1,460,619.63.",
+      "priority": 100,
+      "tags": [
+        "Alien-Herbs-business-plan-financial3-1758125906671"
+      ],
+      "metrics": [
+        {
+          "dataset_name": "Alien-Herbs-business-plan-financial3-1758125906671 (Y1 FCF)",
+          "column_name": "Unnamed: 22",
+          "total": 1460619.630483944,
+          "average": 1460619.630483944,
+          "minimum": 1460619.630483944,
+          "maximum": 1460619.630483944,
+          "top_values": [
+            {
+              "label": "Subtotal",
+              "value": 1460619.630483944
+            },
+            {
+              "label": "Accounts payable balance",
+              "value": 0.0
+            },
+            {
+              "label": "Advertising & Marketing",
+              "value": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unnamed: 22 peaks at 1,460,619.63 for Subtotal",
+      "description": "Total unnamed: 22 of 1,460,619.63. Average of 1,460,619.63. Range 1,460,619.63 to 1,460,619.63. Top performer Subtotal contributing 1,460,619.63.",
+      "priority": 100,
+      "tags": [
+        "Alien-Herbs-business-plan-financial3-1758125906671"
+      ],
+      "metrics": [
+        {
+          "dataset_name": "Alien-Herbs-business-plan-financial3-1758125906671 (15month FCF)",
+          "column_name": "Unnamed: 22",
+          "total": 1460619.630483944,
+          "average": 1460619.630483944,
+          "minimum": 1460619.630483944,
+          "maximum": 1460619.630483944,
+          "top_values": [
+            {
+              "label": "Subtotal",
+              "value": 1460619.630483944
+            },
+            {
+              "label": "Accounts receivable balance",
+              "value": 0.0
+            },
+            {
+              "label": "Advertising & Marketing",
+              "value": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unnamed: 19 peaks at 1,327,387.50 for TOTAL CASH RECEIPTS",
+      "description": "Total unnamed: 19 of 2,552,251.85. Average of 1,276,125.92. Range 1,224,864.35 to 1,327,387.50. Top performer TOTAL CASH RECEIPTS contributing 1,327,387.50.",
+      "priority": 100,
+      "tags": [
+        "Alien-Herbs-business-plan-financial3-1758125906671"
+      ],
+      "metrics": [
+        {
+          "dataset_name": "Alien-Herbs-business-plan-financial3-1758125906671 (Y2FCF)",
+          "column_name": "Unnamed: 19",
+          "total": 2552251.846590909,
+          "average": 1276125.9232954546,
+          "minimum": 1224864.346590909,
+          "maximum": 1327387.5,
+          "top_values": [
+            {
+              "label": "TOTAL CASH RECEIPTS",
+              "value": 1327387.5
+            },
+            {
+              "label": "Subtotal",
+              "value": 1224864.346590909
+            },
+            {
+              "label": "Accounts payable balance",
+              "value": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unnamed: 17 peaks at 0.00 for Accounts payable balance",
+      "description": "Total unnamed: 17 of 0.00. Average of 0.00. Range 0.00 to 0.00. Top performer Accounts payable balance contributing 0.00.",
+      "priority": 100,
+      "tags": [
+        "Alien-Herbs-business-plan-financial3-1758125906671"
+      ],
+      "metrics": [
+        {
+          "dataset_name": "Alien-Herbs-business-plan-financial3-1758125906671 (Sheet8)",
+          "column_name": "Unnamed: 17",
+          "total": 0.0,
+          "average": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "top_values": [
+            {
+              "label": "Accounts payable balance",
+              "value": 0.0
+            },
+            {
+              "label": "Accounts receivable balance",
+              "value": 0.0
+            },
+            {
+              "label": "Advertising & Marketing",
+              "value": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unnamed: 15 peaks at 0.00 for Alien Herbs",
+      "description": "Total unnamed: 15 of 1,224,864.35. Average of 1,224,864.35. Range 1,224,864.35 to 1,224,864.35. Top performer Alien Herbs contributing 0.00.",
+      "priority": 100,
+      "tags": [
+        "Alien-Herbs-business-plan-financial3-1758125906671"
+      ],
+      "metrics": [
+        {
+          "dataset_name": "Alien-Herbs-business-plan-financial3-1758125906671 (P&L Year 2)",
+          "column_name": "Unnamed: 15",
+          "total": 1224864.3465909092,
+          "average": 1224864.3465909092,
+          "minimum": 1224864.3465909092,
+          "maximum": 1224864.3465909092,
+          "top_values": [
+            {
+              "label": "Alien Herbs",
+              "value": 0.0
+            },
+            {
+              "label": "Ammortization",
+              "value": 0.0
+            },
+            {
+              "label": "Brokerage",
+              "value": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unnamed: 16 peaks at 0.00 for Alien Herbs",
+      "description": "Total unnamed: 16 of -31,917.50. Average of -31,917.50. Range -31,917.50 to -31,917.50. Top performer Alien Herbs contributing 0.00.",
+      "priority": 95,
+      "tags": [
+        "Alien-Herbs-business-plan-financial3-1758125906671"
+      ],
+      "metrics": [
+        {
+          "dataset_name": "Alien-Herbs-business-plan-financial3-1758125906671 (P&L Year 2)",
+          "column_name": "Unnamed: 16",
+          "total": -31917.500000000233,
+          "average": -31917.500000000233,
+          "minimum": -31917.500000000233,
+          "maximum": -31917.500000000233,
+          "top_values": [
+            {
+              "label": "Alien Herbs",
+              "value": 0.0
+            },
+            {
+              "label": "Ammortization",
+              "value": 0.0
+            },
+            {
+              "label": "Brokerage",
+              "value": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    "Investigate drivers behind Unnamed: 22 in Alien-Herbs-business-plan-financial3-1758125906671 (Y1 FCF) to sustain performance.",
+    "Investigate drivers behind Unnamed: 22 in Alien-Herbs-business-plan-financial3-1758125906671 (15month FCF) to sustain performance.",
+    "Investigate drivers behind Unnamed: 19 in Alien-Herbs-business-plan-financial3-1758125906671 (Y2FCF) to sustain performance.",
+    "Investigate drivers behind Unnamed: 17 in Alien-Herbs-business-plan-financial3-1758125906671 (Sheet8) to sustain performance.",
+    "Investigate drivers behind Unnamed: 15 in Alien-Herbs-business-plan-financial3-1758125906671 (P&L Year 2) to sustain performance."
+  ],
+  "risks": [
+    "If Unnamed: 22 declines, the organisation may miss targets tied to Alien-Herbs-business-plan-financial3-1758125906671 (Y1 FCF).",
+    "If Unnamed: 22 declines, the organisation may miss targets tied to Alien-Herbs-business-plan-financial3-1758125906671 (15month FCF).",
+    "If Unnamed: 19 declines, the organisation may miss targets tied to Alien-Herbs-business-plan-financial3-1758125906671 (Y2FCF).",
+    "If Unnamed: 17 declines, the organisation may miss targets tied to Alien-Herbs-business-plan-financial3-1758125906671 (Sheet8).",
+    "If Unnamed: 15 declines, the organisation may miss targets tied to Alien-Herbs-business-plan-financial3-1758125906671 (P&L Year 2)."
+  ],
+  "opportunities": [
+    "Leverage strengths in Unnamed: 22 (Alien-Herbs-business-plan-financial3-1758125906671 (Y1 FCF)) to expand the top-performing segments.",
+    "Leverage strengths in Unnamed: 22 (Alien-Herbs-business-plan-financial3-1758125906671 (15month FCF)) to expand the top-performing segments.",
+    "Leverage strengths in Unnamed: 19 (Alien-Herbs-business-plan-financial3-1758125906671 (Y2FCF)) to expand the top-performing segments.",
+    "Leverage strengths in Unnamed: 17 (Alien-Herbs-business-plan-financial3-1758125906671 (Sheet8)) to expand the top-performing segments.",
+    "Leverage strengths in Unnamed: 15 (Alien-Herbs-business-plan-financial3-1758125906671 (P&L Year 2)) to expand the top-performing segments."
+  ],
+  "appendix_notes": [
+    "Source: Alien-Herbs-business-plan-financial3-1758125906671 (Assumptions) \u2014 26 rows, 2 columns",
+    "Source: Alien-Herbs-business-plan-financial3-1758125906671 (Start-Up Costs ) \u2014 20 rows, 4 columns",
+    "Source: Alien-Herbs-business-plan-financial3-1758125906671 (Initial working capital ) \u2014 21 rows, 22 columns",
+    "Source: Alien-Herbs-business-plan-financial3-1758125906671 (Infrastructure) \u2014 38 rows, 5 columns",
+    "Source: Alien-Herbs-business-plan-financial3-1758125906671 (Cost assumptions - Peppers) \u2014 28 rows, 5 columns",
+    "Source: Alien-Herbs-business-plan-financial3-1758125906671 (Cost assumptions - Greens) \u2014 37 rows, 5 columns",
+    "Source: Alien-Herbs-business-plan-financial3-1758125906671 (Revenue Assumptions) \u2014 34 rows, 15 columns",
+    "Source: Alien-Herbs-business-plan-financial3-1758125906671 (COGS) \u2014 20 rows, 15 columns",
+    "Source: Alien-Herbs-business-plan-financial3-1758125906671 (Y1 FCF) \u2014 54 rows, 23 columns",
+    "Source: Alien-Herbs-business-plan-financial3-1758125906671 (15month FCF) \u2014 54 rows, 23 columns",
+    "Source: Alien-Herbs-business-plan-financial3-1758125906671 (Costs - Fixed & Variable ) \u2014 37 rows, 18 columns",
+    "Source: Alien-Herbs-business-plan-financial3-1758125906671 (P&L) \u2014 24 rows, 14 columns",
+    "Source: Alien-Herbs-business-plan-financial3-1758125906671 (Revenue Year 2) \u2014 34 rows, 15 columns",
+    "Source: Alien-Herbs-business-plan-financial3-1758125906671 (COGS (Y2)) \u2014 17 rows, 15 columns",
+    "Source: Alien-Herbs-business-plan-financial3-1758125906671 (Costs - F&V Y2) \u2014 41 rows, 16384 columns",
+    "Source: Alien-Herbs-business-plan-financial3-1758125906671 (Y2FCF) \u2014 55 rows, 20 columns",
+    "Source: Alien-Herbs-business-plan-financial3-1758125906671 (Sheet8) \u2014 47 rows, 18 columns",
+    "Source: Alien-Herbs-business-plan-financial3-1758125906671 (P&L Year 2) \u2014 25 rows, 17 columns"
+  ]
+}

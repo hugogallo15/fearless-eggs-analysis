@@ -1,0 +1,143 @@
+{
+  "title": "Investor Update",
+  "data_summaries": [
+    {
+      "dataset": {
+        "name": "all_cells_long-1758131410157",
+        "display_name": "all_cells_long-1758131410157",
+        "source": "C:\\tools\\react\\fearless-eggs-analysis\\data\\uploads\\all_cells_long-1758131410157.csv",
+        "sheet_name": null
+      },
+      "row_count": 21234,
+      "column_count": 4,
+      "numeric_column_count": 2,
+      "top_metrics": [
+        {
+          "dataset_name": "all_cells_long-1758131410157",
+          "column_name": "Col",
+          "total": 134270762.0,
+          "average": 6323.385231232928,
+          "minimum": 1.0,
+          "maximum": 16384.0,
+          "top_values": [
+            {
+              "label": "Costs - F&V Y2",
+              "value": 134229174.0
+            },
+            {
+              "label": "Y1 FCF",
+              "value": 6972.0
+            },
+            {
+              "label": "15month FCF",
+              "value": 6601.0
+            }
+          ]
+        },
+        {
+          "dataset_name": "all_cells_long-1758131410157",
+          "column_name": "Row",
+          "total": 160493.0,
+          "average": 7.558302722049543,
+          "minimum": 1.0,
+          "maximum": 56.0,
+          "top_values": [
+            {
+              "label": "Costs - F&V Y2",
+              "value": 73002.0
+            },
+            {
+              "label": "Y1 FCF",
+              "value": 13961.0
+            },
+            {
+              "label": "Y2FCF",
+              "value": 13287.0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "title": "Col peaks at 134,229,174.00 for Costs - F&V Y2",
+      "description": "Total col of 134,270,762.00. Average of 6,323.39. Range 1.00 to 16,384.00. Top performer Costs - F&V Y2 contributing 134,229,174.00.",
+      "priority": 100,
+      "tags": [
+        "all_cells_long-1758131410157"
+      ],
+      "metrics": [
+        {
+          "dataset_name": "all_cells_long-1758131410157",
+          "column_name": "Col",
+          "total": 134270762.0,
+          "average": 6323.385231232928,
+          "minimum": 1.0,
+          "maximum": 16384.0,
+          "top_values": [
+            {
+              "label": "Costs - F&V Y2",
+              "value": 134229174.0
+            },
+            {
+              "label": "Y1 FCF",
+              "value": 6972.0
+            },
+            {
+              "label": "15month FCF",
+              "value": 6601.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Row peaks at 73,002.00 for Costs - F&V Y2",
+      "description": "Total row of 160,493.00. Average of 7.56. Range 1.00 to 56.00. Top performer Costs - F&V Y2 contributing 73,002.00.",
+      "priority": 95,
+      "tags": [
+        "all_cells_long-1758131410157"
+      ],
+      "metrics": [
+        {
+          "dataset_name": "all_cells_long-1758131410157",
+          "column_name": "Row",
+          "total": 160493.0,
+          "average": 7.558302722049543,
+          "minimum": 1.0,
+          "maximum": 56.0,
+          "top_values": [
+            {
+              "label": "Costs - F&V Y2",
+              "value": 73002.0
+            },
+            {
+              "label": "Y1 FCF",
+              "value": 13961.0
+            },
+            {
+              "label": "Y2FCF",
+              "value": 13287.0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    "Investigate drivers behind Col in all_cells_long-1758131410157 to sustain performance.",
+    "Investigate drivers behind Row in all_cells_long-1758131410157 to sustain performance."
+  ],
+  "risks": [
+    "If Col declines, the organisation may miss targets tied to all_cells_long-1758131410157.",
+    "If Row declines, the organisation may miss targets tied to all_cells_long-1758131410157."
+  ],
+  "opportunities": [
+    "Leverage strengths in Col (all_cells_long-1758131410157) to expand the top-performing segments.",
+    "Leverage strengths in Row (all_cells_long-1758131410157) to expand the top-performing segments."
+  ],
+  "appendix_notes": [
+    "Source: all_cells_long-1758131410157 \u2014 21234 rows, 4 columns"
+  ]
+}
